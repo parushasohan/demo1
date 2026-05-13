@@ -1,1 +1,2 @@
 hey we are learning git an github
+its a second day of learning git commands
